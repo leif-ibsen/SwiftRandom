@@ -7,7 +7,7 @@
 
 import Foundation
 
-public struct MT64: BitGenerator, CustomStringConvertible, Equatable {
+public struct MT64: BitGenerator, CustomStringConvertible, Equatable, Sendable {
     
     static let N = 312
 

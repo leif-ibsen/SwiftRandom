@@ -6,7 +6,7 @@
 //
 
 /// The bit generator protocol that the RNG structure requires
-public protocol BitGenerator: RandomNumberGenerator {
+public protocol BitGenerator: RandomNumberGenerator, Sendable {
 
     /// Description of `self`
     var description: String { get }

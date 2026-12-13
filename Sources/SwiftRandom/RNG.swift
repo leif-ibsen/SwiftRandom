@@ -13,7 +13,7 @@ public typealias Byte = UInt8
 /// Array of unsigned 8 bit values
 public typealias Bytes = [UInt8]
 
-public struct RNG: CustomStringConvertible {
+public struct RNG: CustomStringConvertible, Sendable {
     
     static let D53 = Double(1 << 53)
     

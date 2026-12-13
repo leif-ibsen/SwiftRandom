@@ -80,14 +80,14 @@ To use SwiftRandom, in your project Package.swift file add a dependency like
 
 ```swift
 dependencies: [
-  package(url: "https://github.com/leif-ibsen/SwiftRandom", from: "3.0.0"),
+  package(url: "https://github.com/leif-ibsen/SwiftRandom", from: "3.1.0"),
 ]
 ```
 
 SwiftRandom itself does not depend on other packages.
 
 > Important:
-SwiftRandom requires Swift 6.0. It also requires that the `Int` and `UInt` types be 64 bit types.
+SwiftRandom requires Swift 6. It also requires that the `Int` and `UInt` types be 64 bit types.
 >
 > SwiftRandom uses the `Int128` and `UInt128` types. Therefore, for `macOS` the version must be at least 15,
 for `iOS` the version must be at least 18, and for `watchOS` the version must be at least 11.

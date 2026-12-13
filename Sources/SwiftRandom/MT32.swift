@@ -7,7 +7,7 @@
 
 import Foundation
 
-public struct MT32: BitGenerator, CustomStringConvertible, Equatable {
+public struct MT32: BitGenerator, CustomStringConvertible, Equatable, Sendable {
     
     // Polynomial coefficients - used in the jump function
     static let coefficients: [UInt32] = [

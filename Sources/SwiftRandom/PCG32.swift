@@ -7,7 +7,7 @@
 
 import Foundation
 
-public struct PCG32: BitGenerator, CustomStringConvertible, Equatable {
+public struct PCG32: BitGenerator, CustomStringConvertible, Equatable, Sendable {
     
     /// The standard multiplier = 6364136223846793005
     public static let Multiplier = UInt64(6364136223846793005)
